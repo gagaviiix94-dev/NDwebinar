@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="sr-Latn" data-type="service" data-radius="soft" data-buttons="solid" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI radi – ti zarađuješ: besplatan webinar o izradi sajtova uz AI</title>
+<meta name="description" content="Besplatan webinar uživo na Zoom-u za početnike: kako se uz AI pravi sajt i kako se ta usluga nudi klijentima. Subota, 12. 12. 2026. u 19 h.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI radi – ti zarađuješ: besplatan webinar o izradi sajtova uz AI">
+<meta property="og:description" content="Besplatan webinar uživo na Zoom-u, subota 12. 12. 2026. u 19 h. Link za Zoom i snimak stižu mejlom.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#232421">
+<!-- <link rel="canonical" href="https://www.naucidizajn.com/[adresa-stranice]"> : kada se zna konačna adresa -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preload" href="assets/client/fonts/onest-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/client/fonts/onest-latin-ext-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+/* Brend font Nauči Dizajn: Raptor Text, isti fajlovi koje koristi naucidizajn.com (Webflow CDN brenda).
+   Gde se ne učita, stranica koristi Onest (OFL licenca, fajlovi u assets/client/fonts). */
+@font-face { font-family: "Raptor Text"; src: url("https://cdn.prod.website-files.com/6114c0249ef45bc2232a4788/65bd4838ea5e3885f0b9cad3_RaptorText-Regular.ttf") format("truetype"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Raptor Text"; src: url("https://cdn.prod.website-files.com/6114c0249ef45bc2232a4788/65bd48495f1bb18bfc54cdee_RaptorText-Medium.ttf") format("truetype"); font-weight: 500; font-style: normal; font-display: swap; }
+@font-face { font-family: "Onest"; src: url("assets/client/fonts/onest-latin-ext-wght-normal.woff2") format("woff2-variations"); font-weight: 100 900; font-style: normal; font-display: swap;
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Onest"; src: url("assets/client/fonts/onest-latin-wght-normal.woff2") format("woff2-variations"); font-weight: 100 900; font-style: normal; font-display: swap;
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+/* start.mjs brand --bg #F2EFE6 --ink #232421 --accent #DBFF00 --surface #FFFFFF --muted #5D6258 --type onest
+   (boje izmerene na naucidizajn.com); tekst na tamnoj podlozi po briefu: #FFFFFF i #CDD2C6 */
+:root {
+  --p-bg: #f2efe6; --p-surface: #ffffff; --p-ink: #232421; --p-muted: #5d6258;
+  --p-accent: #dbff00; --p-accent-ink: #232421; --p-action: #232421; --p-action-ink: #f2efe6;
+  --p-inv-bg: #232421; --p-inv-surface: #2f302d; --p-inv-ink: #ffffff; --p-inv-muted: #cdd2c6;
+  --p-inv-accent: #dbff00; --p-inv-accent-ink: #232421; --p-inv-action: #dbff00; --p-inv-action-ink: #232421;
+  --font-display: "Raptor Text", "Onest", system-ui, sans-serif;
+  --font-text: "Raptor Text", "Onest", system-ui, sans-serif;
+  --display-weight: 500;
+  --display-tracking: -0.035em;
+  --display-tracking-xl: -0.04em;
+  /* vrednosti iz briefa (tačka 7) gde ne menjaju identitet brenda:
+     H1 56/44/34, H2 36/32/28, H3 24/22/22, paragraf 18/18/16 (i uvodni), pomoćni tekst 14,
+     dugmad najmanje 48 px visine, tekst dugmeta 18 desktop / 16 tablet i telefon; glavni sadržaj najviše 1200 px
+     (brief predlaže 1120; 1200 daje marginu od 120 px na 1440, istu sa obe strane svake sekcije) */
+  --ly-h1: var(--ly-h1-quiet);
+  --t-h2: clamp(28px, .762vw + 25.03px, 36px);
+  --t-h3: 22px;
+  --t-lead: 16px;
+  --ly-lead: var(--t-lead);
+  --container: 1200px;
+  --btn-h: 48px;
+}
+@media (min-width: 640px) { :root { --t-body: 18px; --t-lead: 18px; } }
+@media (min-width: 1024px) { :root { --t-h3: 24px; --t-lead: 18px; } }
+/* 1024 do 1279 (položen tablet, mali laptop): H1 44 px kao tablet iz briefa, da i duži naslov stane u prvi ekran */
+@media (min-width: 1024px) and (max-width: 1279px) { :root { --ly-h1: 44px; } }
+/* radius po briefu: dugmad 10 px, kartice i fotografije 16 px */
+html[data-radius="soft"] { --r-btn: 10px; --r-lg: 16px; }
+h2, .t-h2 { line-height: 1.2; }
+h3, .t-h3 { line-height: 1.3; }
+body { line-height: 1.6; }
+.hero h1 { line-height: 1.1; }
+.btn { font-size: 16px; }
+@media (min-width: 1024px) { .btn { font-size: 18px; } }
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<style>
+/* page CSS: samo ono što komplet nema */
+.nav__logo img { display: block; width: 150px; height: auto; }
+.hero__when { margin-top: var(--s-5); font-weight: 500; line-height: 1.5; max-width: 40ch; }
+.hero__text > .btn-row { margin-top: var(--s-6); }
+.hero__note { margin-top: var(--s-3); font-size: var(--t-small); color: var(--muted); max-width: 44ch; }
+
+/* oznaka nacrta: sve što klijent tek treba da dostavi (brief, tačka 3) */
+.draft { outline: 2px dashed #e5484d; outline-offset: 3px; }
+
+/* B: mesto za demo snimak (materijal nije dostavljen) */
+.slot { position: relative; display: grid; place-items: center; border-radius: var(--r-lg); background: var(--p-inv-bg); color: var(--p-inv-ink); }
+.slot__mark { width: clamp(56px, 8vw, 112px); height: auto; fill: var(--p-inv-accent); }
+.slot__label { margin-top: var(--s-4); font-size: var(--t-small); line-height: 1.5; color: var(--ink); }
+#primer { --ly-head: 200px; }
+
+@media (max-width: 639px) { #primer .slot { height: auto; aspect-ratio: 4 / 3; } }
+@media (min-width: 640px) and (max-width: 1023px) { #primer .slot { height: auto; flex: 1 1 auto; min-height: 320px; } }
+
+/* hero od 1024 do 1279: zbijeniji razmaci, da i naslov u četiri reda stane u prvi ekran (1024 x 768) */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .hero__text > * + *, .hero__when { margin-top: var(--s-4); }
+  .hero__text > .btn-row { margin-top: var(--s-5); }
+  .hero__text > .hero__kicker + h1 { margin-top: var(--s-3); }
+  .hero__note { margin-top: var(--s-3); }
+}
+
+/* hero na telefonu: fotografija bez kartice preko lica (ime predavača je u sekciji Predavač), zbijeniji razmaci */
+@media (max-width: 639px) {
+  .hero--split .ly-float { display: none; }
+  .hero__text > .hero__kicker + h1 { margin-top: var(--s-3); }
+  .hero__when { margin-top: var(--s-3); }
+  .hero__text > .btn-row { margin-top: var(--s-4); }
+  .hero__note { margin-top: var(--s-2); }
+  .hero--split .hero__media { margin-top: var(--s-4); }
+}
+
+/* dugo dugme iz briefa: na uskom ekranu tekst prelazi u drugi red umesto da izađe iz ekrana */
+@media (max-width: 400px) { .btn { white-space: normal; height: auto; min-height: var(--btn-h); padding-block: var(--s-3); text-align: center; line-height: 1.3; } }
+
+
+/* C: tri numerisane teme (broj u redu naslova, opis na levoj liniji) */
+.teme { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-6); }
+.teme li { display: grid; gap: var(--s-2); }
+.teme h3 { display: flex; align-items: center; gap: var(--s-3); font-size: var(--t-h3); line-height: 1.3; }
+.teme h3 .step-num { flex: none; }
+#teme .btn-row { margin-top: var(--s-7); }
+/* 1024 do 1279: uži stub teksta, pa zbijeniji razmaci da dugme ostane iznad donje ivice ekrana */
+@media (min-width: 1024px) and (max-width: 1279px) {
+  #teme .section-head { margin-bottom: var(--s-6); }
+  .teme { gap: var(--s-5); }
+  #teme .btn-row { margin-top: var(--s-6); }
+}
+
+/* D: objave polaznika (snimci ekrana, bez izmena) i fotografija koja se razvija */
+.objava { margin: 0; }
+.objava > img { display: block; width: 100%; height: auto; }
+.develop { margin: 0; border-radius: var(--r-lg); overflow: hidden; aspect-ratio: 3 / 2; }
+.develop > img { display: block; width: 100%; height: 100%; object-fit: cover; }
+#polaznici .section-head + .objava { margin-top: var(--s-7); }
+@media (max-width: 639px) { #polaznici .section-head + .objava { margin-top: var(--s-6); } }
+.objave { row-gap: var(--s-5); align-items: stretch; }
+/* tablet: jedan ekran; tekst preko cele širine, ispod fotografija koja uzima ostatak ekrana, pa četiri objave
+   dve po dve (Gordanina objava ostaje na telefonu i desktopu) */
+@media (min-width: 640px) and (max-width: 1023px) {
+  #polaznici.g2 { --h: 1; }
+  #polaznici.g2 > .wrap { display: flex; flex-direction: column; row-gap: var(--s-7); }
+  #polaznici .group { flex: 1 1 auto; min-height: 0; }
+  #polaznici .group > .grid { display: flex; flex-direction: column; flex: 1 1 auto; min-height: 0; }
+  #polaznici .group .objava { display: none; }
+  #polaznici .develop { flex: 1 1 0; min-height: 200px; aspect-ratio: auto; }
+  #polaznici .develop > img { object-position: 50% 70%; }
+  #polaznici .objave > .objava { grid-column: auto / span 6; }
+}
+
+/* E: izjave polaznika o predavaču, prenete iz njihovih objava */
+.izjave { display: grid; gap: var(--s-5); margin-top: var(--s-7); }
+.izjava { margin: 0; padding-top: var(--s-5); border-top: 1px solid var(--line); }
+.izjava blockquote { font-size: var(--t-lead); line-height: 1.5; }
+.izjava figcaption { margin-top: var(--s-2); font-size: var(--t-small); color: var(--muted); }
+
+/* F: naslov i fotografija u redu, pitanja u dve kolone od tableta naviše */
+.pitanja-head { margin-bottom: var(--s-7); }
+.pitanja-head > .section-head { margin-bottom: 0; }
+.pitanja-foto { height: 224px; }
+/* tablet: red sa naslovom raste do dna ekrana i fotografija je visoka koliko red; na visokom tabletu fotografija
+   prelazi ispod naslova, preko cele širine, da ne bi bila uska i visoka */
+@media (min-width: 640px) and (max-width: 1023px) {
+  .pitanja-head { flex: 1 1 auto; min-height: 0; align-items: stretch; }
+  .pitanja-head > * { grid-column: auto / span 6; }
+  .pitanja-foto { height: auto; min-height: 160px; }
+}
+@media (min-width: 640px) and (max-width: 1023px) and (min-height: 1080px) {
+  .pitanja-head { display: flex; flex-direction: column; row-gap: var(--s-6); }
+  .pitanja-foto { flex: 1 1 0; min-height: 200px; }
+}
+@media (max-width: 639px) { .pitanja-foto { height: auto; aspect-ratio: 1 / 1; margin-top: var(--s-5); } }
+#pitanja .faq > .faq__item { align-content: start; }
+/* pitanja su h3 po strukturi, ali manja od H3 iz briefa (20 desktop, 18 tablet i telefon): šest pitanja sa odgovorima staje u jedan ekran na tabletu i u dva na telefonu */
+#pitanja .faq .faq__item > h3 { font-size: 18px; line-height: 1.4; }
+@media (min-width: 1024px) { #pitanja .faq .faq__item > h3 { font-size: 20px; } }
+@media (min-width: 640px) { #pitanja .faq { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: var(--gutter); } #pitanja .faq > .faq__item:nth-child(2) { padding-top: 0; } }
+
+/* tablet: predavač na jednom ekranu, tekst i fotografija jedno pored drugog */
+@media (min-width: 640px) and (max-width: 1023px) {
+  #predavac .grid.fill:has(> .frame--fill) { display: grid; gap: var(--gutter); }
+  #predavac .grid.fill > * { grid-column: auto / span 6; }
+  #predavac .grid.fill > .frame--fill { height: 100%; min-height: 0; flex: none; }
+  #predavac .izjava blockquote { font-size: var(--t-body); }
+}
+
+/* G: naslov i koraci levo, forma desno (desktop); na tabletu naslov preko cele širine, koraci 5 i forma 7 kolona */
+.prijava-grid > .prijava-head { margin-bottom: 0; }
+.prijava-koraci { margin-top: var(--s-7); }
+@media (min-width: 1024px) {
+  .prijava-grid > .prijava-head { grid-column: 1 / span 6; grid-row: 1; }
+  .prijava-grid > .prijava-koraci { grid-column: 1 / span 6; grid-row: 2; }
+  .prijava-grid > .prijava__form { grid-column: 7 / span 6; grid-row: 1 / span 2; }
+}
+@media (min-width: 640px) and (max-width: 1023px) {
+  .prijava-grid > * { grid-column: 1 / -1; }
+  .prijava-koraci { margin-top: 0; }
+  .koraci { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--gutter); margin-top: var(--s-3); }
+  .prijava__form { margin-top: var(--s-4); }
+  .prijava__form .form > .field { grid-column: auto; }
+}
+
+/* G: prijava u završnom ekranu */
+@media (min-width: 1024px) { .prijava__form { padding: var(--s-7); border-radius: var(--r-lg); background: var(--p-inv-surface); } }
+.koraci-naslov { font-size: var(--t-h3); line-height: 1.3; }
+.koraci { list-style: none; margin: var(--s-4) 0 0; padding: 0; display: grid; gap: var(--s-4); }
+.koraci li { display: grid; grid-template-columns: 32px minmax(0, 1fr); column-gap: var(--s-4); align-items: start; }
+.koraci li > div { padding-top: 4px; }
+.koraci b { font-weight: 500; }
+.field__hint { font-weight: 400; color: var(--muted); }
+.prijava__form .field { align-content: start; }
+/* ivica polja 3,5:1 do 4,1:1 prema tamnoj podlozi (WCAG 1.4.11); greška zadržava svoju crvenu ivicu od 2 px */
+.prijava__form .field input:not([aria-invalid="true"]) { border-color: #80847c; }
+/* dok se prijava šalje: dugme je onemogućeno (system.js) i to se vidi */
+.btn[aria-busy="true"] { cursor: progress; opacity: .7; }
+.form__privacy { font-size: var(--t-small); color: var(--muted); }
+/* Nizak ekran (laptop 1366 x 768 sa trakama pregledača, položen telefon, uvećanje 200 %): od 640 px naviše
+   sekcije i hero rastu sa sadržajem, umesto da tekst pređe preko sledeće sekcije. Gde sadržaj staje u ekran,
+   sekcija je tačno jedan ekran (objave polaznika dva), kao i pre. */
+@media (min-width: 640px) {
+  main > :is(section, .section):not(.hero), footer.closing {
+    height: auto; min-height: calc(var(--h, 1) * 100vh); min-height: calc(var(--h, 1) * 100svh);
+    display: flex; flex-direction: column;
+  }
+  main > :is(section, .section):not(.hero) > .wrap, footer.closing > .wrap { flex: 1 0 auto; height: auto; min-height: 0; }
+  main > :is(section, .section) > .wrap > .fill, .group > .fill { min-height: auto; }
+  main > :is(section, .section).g2 > .wrap { grid-template-rows: 1fr 1fr; }
+  main > .hero { height: auto; min-height: 100vh; min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: 1fr; }
+  main > .hero > .wrap { height: auto; }
+}
+
+/* samo u demo prikazu (assets/demo-forma.js) */
+.form__demo { grid-column: 1 / -1; margin: 0; padding: var(--s-2) var(--s-3); border: 1px dashed currentColor; border-radius: var(--r-sm); font-size: var(--t-small); line-height: 1.5; }
+@media (max-width: 639px) { .prijava__form { margin-top: var(--s-7); } }
+
+</style>
+</head>
+<body>
+<!-- type: service (site-kind other): besplatan webinar Nauči Dizajn "AI radi – ti zarađuješ"; glavna radnja: Rezerviši svoje besplatno mesto
+     deal: hero split (dealt film, pa photo: nema filma ni fotografije sa mirnom tamnom stranom, a brief traži da naslov i prijava vode, uz manju fotografiju predavača),
+           nav nav-centre + nav--tone (tamna traka brenda), close: forma za prijavu umesto close-type (forma je cilj stranice),
+           footer footer-columns sveden na pravni red, rhythm space -> naizmenično tamno i krem kao na naucidizajn.com (limeta dugme samo na tamnoj podlozi),
+           buttons solid, mark: logo klijenta, palette: boje brenda (start.mjs brand), type onest iza brend fonta Raptor Text
+     moments: picture-develops u #polaznici (fotografija Justina sa njegovim objavama se razvija kada uđe u ekran: pravi događaj, prave objave)
+     ekrani na 1440x900: hero 1, primer 1, teme 1, polaznici 2, predavac 1, pitanja 1, prijava i footer 1 -->
+
+<header class="nav nav--centre nav--tone">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Pređi na sadržaj</a>
+    <a class="nav__logo" href="#top"><img src="assets/client/nd-logo.svg" alt="Nauči Dizajn" width="186" height="41"></a>
+    <nav class="nav__links" aria-label="Glavna navigacija">
+      <div class="nav__item"><a class="nav__link" href="#teme">Teme</a></div>
+      <div class="nav__item"><a class="nav__link" href="#polaznici">Polaznici</a></div>
+      <div class="nav__item"><a class="nav__link" href="#predavac">Predavač</a></div>
+      <div class="nav__item"><a class="nav__link" href="#pitanja">Pitanja</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="#prijava">Rezerviši svoje besplatno mesto</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Meni">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <!-- A. HERO -->
+  <section class="hero hero--split ground-inverse" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <p class="hero__kicker"><span class="dot" aria-hidden="true"></span>Besplatan webinar uživo na Zoom-u</p>
+        <h1 id="hero-h">AI radi – ti zarađuješ</h1>
+        <p class="hero__lead">Webinar za početnike: kako se uz AI pravi sajt, šta na njemu doteruješ i proveravaš sam i kako tu uslugu nudiš klijentima.</p>
+        <p class="hero__when"><time datetime="2026-12-12T19:00+01:00">Subota, 12. decembar 2026. u 19 h</time> <span data-assumed>po beogradskom vremenu (CET)</span>. Traje 45 minuta.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="#prijava">Rezerviši svoje besplatno mesto<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+        <p class="hero__note">Link za Zoom dobijaš mejlom, a nakon webinara šaljemo ti i snimak.</p>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <img src="assets/client/img/nikola-tripkovic-govori-1256.webp" srcset="assets/client/img/nikola-tripkovic-govori-640.webp 640w, assets/client/img/nikola-tripkovic-govori-1256.webp 1256w" sizes="(min-width: 1024px) 44vw, calc(100vw - 48px)" width="1256" height="1432" alt="Nikola Tripković sa mikrofonom govori na Nauči Dizajn okupljanju u Impact Hubu u Beogradu" style="--ly-pos: 50% 30%" fetchpriority="high" data-source="client" data-subject="Nikola Tripković, predavač">
+        <div class="ly-float">
+          <div class="ly-float__row"><span>Predavač</span></div>
+          <div class="ly-float__title">Nikola Tripković, osnivač i CEO Nauči Dizajn</div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <!-- B. KONKRETAN PRIMER SAJTA: materijal nije dostavljen, ovo je mesto za njega.
+       CLIENT FILE demo: assets/client/demo.mp4 (16:9, H.264, bez automatskog zvuka) + assets/client/demo.vtt (titlovi) + assets/client/demo-poster.webp (1920x1080).
+       Sa fajlom: <video class="frame__img" controls preload="metadata" playsinline poster="assets/client/demo-poster.webp"><source src="assets/client/demo.mp4" type="video/mp4"><track kind="captions" src="assets/client/demo.vtt" srclang="sr" label="Srpski" default></video> -->
+  <section class="section" id="primer" aria-labelledby="primer-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="primer-h">Primer sajta napravljenog uz AI</h2>
+        <p>Na webinaru gledaš jedan konkretan sajt: šta je napravio AI, šta je posle doterano ručno i šta je provereno pre objave.</p>
+      </div>
+      <div class="slot fit-screen" role="img" aria-label="Mesto za demo snimak sajta napravljenog uz AI">
+        <svg class="slot__mark" viewBox="0 0 37 41" aria-hidden="true"><path d="M23.4603 4.10178L8.85289 12.5337L3.98584 9.72514L18.5932 1.28906L23.4603 4.10178Z"/><path d="M8.85279 18.1715L28.3418 6.91858L35.2278 10.8939V16.4777L28.3772 12.519L8.84029 23.797L1.9585 19.8238V14.1879L8.85279 18.1715Z"/><path d="M1.9585 30.1038V25.4576L8.82987 29.4246L28.3647 18.1487L35.2278 22.1115V27.762L28.3439 23.7866L9.67993 34.5604L1.9585 30.1038Z"/><path d="M18.5934 39.7089L13.7888 36.9336L27.5732 28.9768L32.3778 31.7499L18.5934 39.7089Z"/></svg>
+      </div>
+      <p class="slot__label"><span class="draft">[Demo sajta: snimak ekrana ili video 16:9, sa titlovima. Uz njega navesti da li je to primer koji se radi na webinaru ili ilustracija mogućeg rada.]</span></p>
+    </div>
+  </section>
+
+  <!-- C. TRI GLAVNE TEME (predlog iz briefa; potvrditi sa stvarnim programom) -->
+  <section class="section ground-inverse" id="teme" aria-labelledby="teme-h" style="--hm: 2">
+    <div class="wrap">
+      <div class="grid grid--top fill">
+        <div class="span-6">
+          <div class="section-head">
+            <h2 id="teme-h">Tri teme za 45 minuta</h2>
+            <p>Redom kojim nastaje sajt: prvo radi AI, zatim ti, a na kraju ga predstavljaš klijentu.</p>
+          </div>
+          <ol class="teme">
+            <li><h3><span class="step-num" aria-hidden="true">1</span>Prva verzija sajta uz AI</h3><p>Kako AI alatu opisuješ šta ti treba i kako od tog opisa nastaje prva verzija sajta.</p></li>
+            <li><h3><span class="step-num" aria-hidden="true">2</span>Tvoja dorada i provera</h3><p>AI ne završava posao sam. Vidiš šta popravljaš u tekstu, slikama i rasporedu i šta proveravaš na telefonu pre objave.</p></li>
+            <li><h3><span class="step-num" aria-hidden="true">3</span>Kako uslugu nudiš klijentima</h3><p>Kako vlasniku male firme objasniš šta dobija novim sajtom i kako mu predstaviš svoju ponudu.</p></li>
+          </ol>
+          <div class="btn-row"><a class="btn btn--primary" href="#prijava">Rezerviši svoje besplatno mesto</a></div>
+        </div>
+        <div class="frame frame--photo frame--fill span-6 start-7">
+          <img class="frame__img" src="assets/client/img/nd-okupljanje-impact-hub-1256.webp" srcset="assets/client/img/nd-okupljanje-impact-hub-640.webp 640w, assets/client/img/nd-okupljanje-impact-hub-1256.webp 1256w, assets/client/img/nd-okupljanje-impact-hub-1800.webp 1800w" sizes="(min-width: 1024px) 80vh, 100vh" width="1256" height="1256" alt="Nikola Tripković sa stepeništa Impact Huba u Beogradu govori okupljenima na Nauči Dizajn networkingu" loading="lazy" data-source="client" data-subject="Nikola Tripković predaje na okupljanju">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- D. PRIMERI POLAZNIKA: objave iz Nauči Dizajn zajednice, kao što su dostavljene -->
+  <section class="section g2" id="polaznici" aria-labelledby="polaznici-h">
+    <div class="wrap">
+      <div class="group">
+        <div class="grid grid--top">
+          <div class="span-6">
+            <div class="section-head">
+              <h2 id="polaznici-h">Prvi sajtovi i prvi klijenti polaznika</h2>
+              <p>Objave članova Nauči Dizajn zajednice, plaćenog programa za izradu sajtova uz AI, prenete bez izmena. Rezultati su pojedinačni i zavise od rada, iskustva i tržišta svakog polaznika.</p>
+            </div>
+            <figure class="objava"><img src="assets/client/img/objava-gordana-jeftic.webp" srcset="assets/client/img/objava-gordana-jeftic-400.webp 400w, assets/client/img/objava-gordana-jeftic.webp 772w" sizes="(min-width: 1024px) 41vw, calc(100vw - 48px)" width="772" height="469" alt="Objava Gordane Jeftić „Već se isplatilo“: napravila je landing stranicu i sredila sajt za svoj posao; otkad je sajt stavila u bio na Instagramu, ljudi zakazuju konsultacije." loading="lazy" data-source="client" data-subject="objava polaznice"></figure>
+          </div>
+          <figure class="develop span-6 start-7" data-moment="picture-develops"><img src="assets/client/img/justin-strelarac-objave-1256.webp" srcset="assets/client/img/justin-strelarac-objave-640.webp 640w, assets/client/img/justin-strelarac-objave-1256.webp 1256w" sizes="(min-width: 1024px) 44vw, calc(100vw - 48px)" width="1256" height="837" alt="Justin Strelarac i Nikola Tripković na Nauči Dizajn networkingu drže uvećane Justinove objave „Drugi sajt“ i „Moj prvi klijent“" loading="lazy" data-source="client" data-subject="polaznik sa svojim objavama"></figure>
+        </div>
+      </div>
+      <div class="grid grid--top objave">
+        <figure class="objava span-6"><img src="assets/client/img/objava-nemanja-jovanovic.webp" srcset="assets/client/img/objava-nemanja-jovanovic-400.webp 400w, assets/client/img/objava-nemanja-jovanovic.webp 772w" sizes="(min-width: 1024px) 41vw, (min-width: 640px) calc(50vw - 60px), calc(100vw - 48px)" width="772" height="333" alt="Objava Nemanje Jovanovića „Moj prvi klijent“: prvi sajt koji je napravio bio je za potencijalnog klijenta, sa kojim je dogovorio saradnju; cena izrade sajta 550 €." loading="lazy" data-source="client" data-subject="objava polaznika"></figure>
+        <figure class="objava span-6"><img src="assets/client/img/objava-stefana-milenkovic.webp" srcset="assets/client/img/objava-stefana-milenkovic-400.webp 400w, assets/client/img/objava-stefana-milenkovic.webp 772w" sizes="(min-width: 1024px) 41vw, (min-width: 640px) calc(50vw - 60px), calc(100vw - 48px)" width="772" height="333" alt="Objava Stefane Milenković „Prvi klijent unlocked“: dogovorila je svoj prvi projekat sa klijentom, uz link ka sajtu auto-škole." loading="lazy" data-source="client" data-subject="objava polaznice"></figure>
+        <figure class="objava span-6"><img src="assets/client/img/objava-martin-sekicki.webp" srcset="assets/client/img/objava-martin-sekicki-400.webp 400w, assets/client/img/objava-martin-sekicki.webp 772w" sizes="(min-width: 1024px) 41vw, (min-width: 640px) calc(50vw - 60px), calc(100vw - 48px)" width="772" height="373" alt="Objava Martina Sekickog „Prvi Klijenat“: sajt za lokal brze hrane iz svog kraja dogovorio je za 300 € plus mesečno održavanje; sajt je u izradi." loading="lazy" data-source="client" data-subject="objava polaznika"></figure>
+        <figure class="objava span-6"><img src="assets/client/img/objava-petar-ivanovic.webp" srcset="assets/client/img/objava-petar-ivanovic-400.webp 400w, assets/client/img/objava-petar-ivanovic.webp 772w" sizes="(min-width: 1024px) 41vw, (min-width: 640px) calc(50vw - 60px), calc(100vw - 48px)" width="772" height="373" alt="Objava Petra Ivanovića „Prvi zakazani sastanci“: dva zakazana sastanka posle osam dana javljanja potencijalnim klijentima, metodom koju je objasnio Nikola." loading="lazy" data-source="client" data-subject="objava polaznika"></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- E. PREDAVAČ -->
+  <section class="section ground-inverse" id="predavac" aria-labelledby="predavac-h" style="--hm: 2">
+    <div class="wrap">
+      <div class="grid grid--top fill">
+        <div class="span-6">
+          <div class="section-head">
+            <h2 id="predavac-h">Nikola Tripković, osnivač i CEO Nauči Dizajn</h2>
+            <p>Nikola vodi Nauči Dizajn zajednicu, u kojoj članovi uče da prave sajtove uz AI i da tu uslugu ponude klijentima.</p>
+          </div>
+          <p>Na webinaru uživo pokazuje kako radi: od prvog uputstva AI alatu do sajta koji je spreman da ga vidi klijent.</p>
+          <div class="izjave">
+            <figure class="izjava"><blockquote>„Odlična metoda za klijente koju je Nikola objasnio, nigde nisam video takav način predstavljanja vrednosti pre sastanka ili saradnje.“</blockquote><figcaption>Petar Ivanović, član Nauči Dizajn zajednice, iz objave „Prvi zakazani sastanci“</figcaption></figure>
+          </div>
+        </div>
+        <div class="frame frame--photo frame--fill span-6 start-7">
+          <img class="frame__img" src="assets/client/img/nikola-sa-polaznicima-1256.webp" srcset="assets/client/img/nikola-sa-polaznicima-640.webp 640w, assets/client/img/nikola-sa-polaznicima-1256.webp 1256w, assets/client/img/nikola-sa-polaznicima-1800.webp 1800w" sizes="(min-width: 1024px) 80vh, (min-width: 640px) 70vh, 100vh" width="1256" height="1256" alt="Nikola Tripković razgovara sa polaznicima na Nauči Dizajn networkingu" loading="lazy" data-source="client" data-subject="Nikola Tripković sa polaznicima">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- F. FAQ: osam tema iz briefa u šest pitanja (cena i troškovi zajedno, Zoom link i pristup zajedno) -->
+  <section class="section section--faq" id="pitanja" aria-labelledby="pitanja-h" style="--hm: 2">
+    <div class="wrap">
+      <div class="grid grid--top pitanja-head">
+        <div class="section-head span-6">
+          <h2 id="pitanja-h">Pitanja pre prijave</h2>
+          <p>Šta treba da znaš o ceni, pristupu, snimku i alatima pre nego što se prijaviš.</p>
+        </div>
+        <div class="frame frame--photo span-6 start-7 pitanja-foto">
+          <img class="frame__img" src="assets/client/img/razgovor-na-okupljanju-1256.webp" srcset="assets/client/img/razgovor-na-okupljanju-640.webp 640w, assets/client/img/razgovor-na-okupljanju-1256.webp 1256w" sizes="(min-width: 1024px) 44vw, (min-width: 640px) and (min-height: 1080px) calc(100vw - 96px), (min-width: 640px) 50vw, calc((100vw - 48px) * 1.5)" width="1256" height="837" alt="Tri polaznice razgovaraju na Nauči Dizajn networkingu" style="object-position: 50% 30%" loading="lazy" data-source="client" data-subject="polaznice u razgovoru">
+        </div>
+      </div>
+      <div class="faq">
+        <div class="faq__item"><h3>Koliko košta i ima li dodatnih troškova?</h3><p>Učešće na webinaru je besplatno. <span class="draft">[Potvrditi: da li alati sa webinara traže plaćenu pretplatu i da li se na kraju webinara predstavlja plaćeni program.]</span></p></div>
+        <div class="faq__item"><h3>Da li mi treba predznanje?</h3><p>Ne treba ti iskustvo u izradi sajtova. Webinar je namenjen ljudima koji nikad nisu napravili sajt.</p></div>
+        <div class="faq__item"><h3>Kako pristupam webinaru na Zoom-u?</h3><p>Link za Zoom šaljemo na email adresu iz prijave. U zakazano vreme ga otvoriš na računaru ili telefonu sa internetom.</p></div>
+        <div class="faq__item"><h3>Kada počinje i koliko traje?</h3><p>Subota, 12. decembar 2026. u 19 h po beogradskom vremenu (CET). Webinar traje 45 minuta.</p></div>
+        <div class="faq__item"><h3>Šta ako ne stignem uživo?</h3><p>Snimak šaljemo mejlom svim prijavljenima posle webinara, i onima koji su bili uživo i onima koji nisu stigli.</p></div>
+        <div class="faq__item"><h3>Koje alate ću videti?</h3><p><span class="draft">[Potvrditi sa predavačem: koje AI alate Nikola koristi na webinaru i da li imaju besplatan plan.]</span></p></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- G. ZAVRŠNA PRIJAVA: forma je cilj svih glavnih dugmadi.
+     data-endpoint: adresa sistema koji prima prijavu (npr. server koji upisuje u Zoom webinar ili email platformu). Dok je prazna, forma koristi
+     mailto na .example (stand-in) i ne prikazuje poruku o uspehu. Poruka o uspehu (data-sent) se prikazuje tek kada sistem vrati 2xx. -->
+<footer class="footer closing footer--dark ground-inverse" id="prijava" aria-labelledby="prijava-h" style="--hm: 2">
+  <div class="wrap">
+    <div class="closing__cta">
+      <div class="grid grid--top prijava-grid">
+        <div class="section-head prijava-head">
+            <h2 id="prijava-h">Prijavi se na besplatan webinar</h2>
+            <p>Za 45 minuta vidiš kako nastaje sajt uz AI i kako tu uslugu nudiš klijentima. Subota, 12. decembar 2026. u 19 h po beogradskom vremenu (CET), uživo na Zoom-u. Učešće je besplatno.</p>
+        </div>
+        <div class="prijava-koraci">
+          <h3 class="koraci-naslov">Kako učestvuješ</h3>
+          <ol class="koraci">
+            <li><span class="step-num" aria-hidden="true">1</span><div><b>Prijavi se.</b> Unesi podatke u formu.</div></li>
+            <li><span class="step-num" aria-hidden="true">2</span><div><b>Pridruži se uživo.</b> U zakazano vreme otvori Zoom link koji dobiješ mejlom.</div></li>
+            <li><span class="step-num" aria-hidden="true">3</span><div><b>Pogledaj snimak.</b> Nakon webinara dobijaš ga na istu email adresu.</div></li>
+          </ol>
+        </div>
+        <div class="prijava__form">
+          <form class="form" action="mailto:prijave@naucidizajn.example" method="post" enctype="text/plain" data-endpoint=""
+                data-sending="Šaljemo tvoju prijavu…"
+                data-sent="Uspešno si se prijavio/la. Link za pristup webinaru dobićeš mejlom, a nakon održavanja i snimak."
+                data-failed="Prijava nije poslata jer veza nije uspela. Podaci su ostali u formi, pokušaj ponovo."
+                data-fix="Ispravi označena polja ({n})." novalidate>
+            <div class="field field--full"><label for="f-ime">Ime</label>
+              <input id="f-ime" name="ime" type="text" autocomplete="given-name" required aria-describedby="f-ime-err">
+              <p class="field__error" id="f-ime-err" hidden>Upiši svoje ime.</p></div>
+            <div class="field field--full"><label for="f-email">Email adresa</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="f-email-hint f-email-err">
+              <span class="field__hint" id="f-email-hint">Na ovu adresu šaljemo link za Zoom i snimak webinara.</span>
+              <p class="field__error" id="f-email-err" hidden>Upiši ispravnu email adresu, sa znakom @.</p></div>
+            <div class="btn-row"><button class="btn btn--primary" type="submit">Rezerviši svoje besplatno mesto</button></div>
+            <p class="form__status" role="status" data-form-status></p>
+            <p class="form__privacy">Prijavom prihvataš <a href="privatnost.html">politiku privatnosti</a> Nauči Dizajn. <span class="draft">[Odobren tekst o privatnosti; ako će prijavljeni dobijati i druge mejlove, posebno polje za saglasnost.]</span></p>
+          </form>
+        </div>
+      </div>
+    </div>
+    <div class="closing__links">
+      <div class="footer__legal">
+        <span>&copy; 2026 Nauči Dizajn&trade;</span>
+        <a href="privatnost.html">Politika privatnosti</a>
+        <span class="draft">[Kontakt: email adresa za pitanja o webinaru]</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar ground-inverse" aria-label="Brza prijava">
+  <a class="btn btn--primary" href="#prijava">Rezerviši svoje besplatno mesto</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+<!-- DEMO stanja forme (?demo=uspeh ili ?demo=neuspeh): obrisati kada se forma poveže sa sistemom za prijave -->
+<script type="module" src="assets/demo-forma.js"></script>
+</body>
+</html>
